@@ -1,7 +1,17 @@
 # Prompts and curation on Leonardo.Ai
 by Josiah Rhys Jacobson and OG source material contributors (where applicable)  
 
-## Notes
+## "Titles"
+
+![Endgame](images/Endgame.jpg)
+
+![Frozen State](images/FrozenState.jpg)
+
+![Ghosts Of Kyiv](images/GhostsOfKyiv.jpg)
+
+![The Forgotten Ones](images/TheForgottenOnes.jpg)
+
+## Other
 
 ### In Simple Terms
 It's a mood board and creative framework for understanding how people feel about technology: our desire for tangible, tactile digital experiences, our nostalgic relationship with older tech, and our interest in reimagining biology through a digital lens.
